@@ -4,7 +4,7 @@ When writing an article, you may use custom HTML to enhance or style parts of wh
 
 ## Icons
 
-* You can [use](https://fontawesome.com/how-to-use/on-the-web/referencing-icons/basic-use) [FontAwesome](https://www.fontawesome.com)'s icons
+* You can [use](https://fontawesome.com/how-to-use/on-the-web/referencing-icons/basic-use) [FontAwesome](https://www.fontawesome.com)
 * You can [use](https://google.github.io/material-design-icons/#using-the-icons-in-html) [Material Icons](https://material.io/resources/icons/?style=baseline)
 
 ## Blocks
