@@ -1,0 +1,1 @@
+To automatically track your site's visitors, you can paste in the javascript code from Google Analytics or OpenWebAnalytics, as for now, these are the only ones I tested and can confirm they're working. Other javascript tracking codes may work just as well, but I didn't test them all.
