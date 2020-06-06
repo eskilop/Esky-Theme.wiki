@@ -16,4 +16,7 @@ You will obtain:
 
 ![button with is-blue class](https://github.com/eskilop/project-addons/raw/master/esky-theme/buttonis.png)
 
-Note that ```<colorname>``` must be one of the following: 'background', 'foreground', 'primary', 'complementary', 'red', 'green', 'orange', 'blue', 'yellow', 'purple', 'lightblue', 'cyan', 'pink'.
+## Notes
+
+* ```<colorname>``` must be one of the following: 'background', 'foreground', 'primary', 'complementary', 'red', 'green', 'orange', 'blue', 'yellow', 'purple', 'lightblue', 'cyan', 'pink'.
+* No check whatsoever is made on the fact that a color must respect its name: you can edit 'Yellow' and assign "#000000" to it with no problem
