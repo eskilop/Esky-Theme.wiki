@@ -8,7 +8,7 @@ Edit the "Socials to add" text, adding your blog name:
 
 ![Add a name](https://github.com/eskilop/project-addons/raw/master/esky-theme/tutorial/social_menu/mysecondblog.png)
 
-Now publish the edits and reload the page, then scroll until you find "My™ second blog URL" section and give it an URL, you can also edit the color and icon section:
+Now publish the edits and **reload the page**, then scroll until you find "My™ second blog URL" section and give it an URL, you can also edit the color and icon section:
 
 ![Edit your button](https://github.com/eskilop/project-addons/raw/master/esky-theme/tutorial/social_menu/customized.png)
 
