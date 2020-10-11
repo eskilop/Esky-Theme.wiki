@@ -2,7 +2,7 @@ A 'Call to action' is typically represented by the 'share with' buttons at the e
 
 ![Call To Action buttons](https://raw.githubusercontent.com/eskilop/project-addons/master/esky-theme/tutorial/call_to_action/cta_strip.png)
 
-There's also a feature that lets you add a message that poits to a particular URL to the very end of all the articles, that's pretty useful if you want to invite your readers to discuss your article in a pre-determined place (i.e.: telegram group, matrix.org room, discord server, etc.). To do that, add your message and URL:
+There's also a feature that lets you add a message that points to a particular URL to the very end of all the articles, that's pretty useful if you want to invite your readers to discuss your article in a pre-determined place (i.e.: telegram group, matrix.org room, discord server, etc.). To do that, add your message and URL:
 
 ![Add your message and relative url](https://raw.githubusercontent.com/eskilop/project-addons/master/esky-theme/tutorial/call_to_action/edits.png)
 
